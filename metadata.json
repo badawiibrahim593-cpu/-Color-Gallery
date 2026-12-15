@@ -1,0 +1,6 @@
+{
+  "name": "Al-Omda Color Gallery 2027 — V5",
+  "description": "معرض دهانات العمدة – وكيل دهانات الجزيرة بنجع حمادي | كتالوج ألوان 2027 التفاعلي وأداة تجربة الألوان الذكية على الحوائط.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
